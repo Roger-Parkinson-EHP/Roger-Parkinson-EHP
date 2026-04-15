@@ -4,7 +4,7 @@ I build financial systems. Treasury, payments, data platforms, AI/ML. 25 years a
 
 ## What I've built
 
-**Event Horizon Partners** (2017-present) — Built the entire technology platform for an NFA-registered quant fund with 3 people. Thousands of ML models in production, sub-millisecond inference, Sharpe ratio above 6. 33 repositories, 7 years, zero downtime.
+**Event Horizon Partners** (2017-present) — Built the entire technology platform for an NFA-registered quant fund with 3 people. Thousands of ML models in production, sub-millisecond inference, Sharpe ratio above 4. 33 repositories, 7 years, zero downtime.
 
 **Treasury platform** (2026) — Built a production treasury and payment operations platform in 3 months. Double-entry ledger, JPMorgan Wallet API integration (V2V, ACH, Wire, RTP), Stripe, Plaid, reconciliation engine, approval workflows. 40 database models, 109 API endpoints. FastAPI, PostgreSQL, Terraform, GCP.
 
